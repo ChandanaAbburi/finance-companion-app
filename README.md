@@ -1,31 +1,36 @@
 # Personal Finance Companion App
 
-## Overview
-
-A Flutter-based mobile app to track expenses, analyze spending habits, and manage savings goals.
+A Flutter-based mobile app to track daily transactions, analyze spending habits, and manage savings goals in a simple and intuitive way.
 
 ## Features
 
-* Dashboard with balance, income, expense
-* Transaction tracking (add/delete)
-* Category-based organization
-* Goal tracking with progress bar
-* Insights with pie chart visualization
+- Dashboard with balance, income, and expense summary
+- Transaction tracking (add, delete, view history)
+- Category-based organization
+- Goal tracking with progress indicator
+- Insights with pie chart visualization
 
 ## Tech Stack
 
-* Flutter
-* Provider (State Management)
-* Local in-memory data
+- Flutter
+- Provider (State Management)
+- Local in-memory data
 
 ## Assumptions
 
-* Data is stored locally (no backend)
-* Categories are user-defined or selected
+- Data is stored locally (no backend)
+- Categories are predefined or user-selected
 
 ## How to Run
 
-1. Clone repo
-2. Run `flutter pub get`
+1. Clone the repository  
+2. Run `flutter pub get`  
 3. Run `flutter run`
+
+## Future Improvements
+
+- Firebase integration
+- Notifications & reminders
+- Dark mode
+- Data persistence using SQLite
 
